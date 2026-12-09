@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "source": "Codex profile statistics",
-  "stats_as_of": "2026-12-06",
+  "stats_as_of": "2026-12-08",
   "date_basis": "Source-provided dates; no timezone conversion",
   "summary": {
-    "lifetime_tokens": 8031723126,
+    "lifetime_tokens": 8168503669,
     "peak_daily_tokens": 422853995,
-    "current_streak_days": 112,
-    "longest_streak_days": 112
+    "current_streak_days": 114,
+    "longest_streak_days": 114
   },
   "daily": [
     {
@@ -600,7 +600,15 @@
     },
     {
       "date": "2026-12-06",
-      "tokens": 135272624
+      "tokens": 195437962
+    },
+    {
+      "date": "2026-12-07",
+      "tokens": 75998583
+    },
+    {
+      "date": "2026-12-08",
+      "tokens": 616622
     }
   ]
 }
