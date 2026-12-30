@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "source": "Codex profile statistics + Antigravity local logs",
-  "stats_as_of": "2026-12-29",
+  "stats_as_of": "2026-12-30",
   "date_basis": "Codex source dates + Antigravity local dates (Asia/Hong_Kong)",
   "summary": {
-    "lifetime_tokens": 8743134870,
+    "lifetime_tokens": 8783544135,
     "peak_daily_tokens": 422853995,
-    "current_streak_days": 135,
-    "longest_streak_days": 135
+    "current_streak_days": 136,
+    "longest_streak_days": 136
   },
   "daily": [
     {
@@ -692,7 +692,11 @@
     },
     {
       "date": "2026-12-29",
-      "tokens": 85605
+      "tokens": 40134889
+    },
+    {
+      "date": "2026-12-30",
+      "tokens": 359981
     }
   ],
   "sources": {
@@ -1302,7 +1306,7 @@
       ]
     },
     "antigravity": {
-      "stats_as_of": "2026-12-29",
+      "stats_as_of": "2026-12-30",
       "timezone": "Asia/Hong_Kong",
       "daily": [
         {
@@ -1387,7 +1391,11 @@
         },
         {
           "date": "2026-12-29",
-          "tokens": 85605
+          "tokens": 40134889
+        },
+        {
+          "date": "2026-12-30",
+          "tokens": 359981
         }
       ]
     }
